@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run table.py",
+			"type": "shell",
+			"command": "C:/Users/HP/Desktop/fura/.venv/Scripts/python.exe",
+			"args": [
+				"table.py"
+			],
+			"isBackground": false,
+			"group": "test"
+		}
+	]
+}
